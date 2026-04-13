@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bedah Soal STS Pendidikan Pancasila — Kelas 6C</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- ══════════ HEADER ══════════ -->
+  <div class="header">
+    <div class="header-icon">🦅</div>
+    <div>
+      <h1>Bedah Soal STS — Pendidikan Pancasila Kelas 6C</h1>
+      <p>SD Islam Imam Syafi'i · Sumatif Tengah Semester 2 · TA 2025-2026</p>
+      <div class="pill">Toleransi · Keberagaman · Persatuan · Provinsi Indonesia</div>
+    </div>
+  </div>
+
+  <!-- ══════════ TABS ══════════ -->
+  <div class="tab-bar">
+    <button class="tab active" onclick="goTab('materi', this)">Materi</button>
+    <button class="tab"        onclick="goTab('soal',   this)">Latihan PG</button>
+    <button class="tab"        onclick="goTab('isian',  this)">Latihan Isian</button>
+    <button class="tab"        onclick="goTab('essay',  this)">Latihan Uraian</button>
+    <button class="tab"        onclick="goTab('flash',  this)">Flashcard</button>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION: MATERI
+  ══════════════════════════════════════ -->
+  <div id="tab-materi" class="section active">
+
+    <!-- 1. TOLERANSI -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('b-tol', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>1. Toleransi</span>
+          <span class="badge b-blue">Topik 1</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="b-tol">
+
+        <div class="hl">
+          <strong>Pengertian Toleransi</strong><br>
+          Sikap menghormati dan menerima perbedaan orang lain <strong>tanpa diskriminasi</strong>.
+          Bukan menyeragamkan semua perbedaan, melainkan hidup berdampingan meski berbeda.
+        </div>
+
+        <div class="hl green">
+          <strong>Mengapa Toleransi Penting?</strong>
+          <ol class="nlist">
+            <li>Menciptakan kerukunan dan kedamaian dalam masyarakat</li>
+            <li>Mencegah konflik antarsuku, agama, dan ras</li>
+            <li>Memperkuat persatuan dan kesatuan bangsa</li>
+            <li>Membuat kehidupan bermasyarakat menjadi harmonis</li>
+          </ol>
+        </div>
+
+        <div class="hl amber">
+          <strong>Contoh Toleransi di Sekolah</strong>
+          <ol class="nlist">
+            <li>Bersedia belajar bersama semua teman tanpa membeda-bedakan suku/agama</li>
+            <li>Tidak mengganggu teman yang sedang berdoa atau beribadah</li>
+            <li>Menghargai pendapat teman yang berbeda</li>
+            <li>Tidak mengejek cara berpakaian teman yang berbeda budaya</li>
+            <li>Tidak melakukan pembullyan terhadap teman yang berbeda daerah</li>
+          </ol>
+        </div>
+
+        <div class="hl blue">
+          <strong>Contoh Toleransi di Masyarakat</strong>
+          <ol class="nlist">
+            <li>Berbagi makanan kepada semua tetangga termasuk yang berbeda agama</li>
+            <li>Tidak mengganggu tetangga yang sedang beribadah di tempat ibadahnya</li>
+            <li>Menghargai teman/tetangga yang berbeda pendapat</li>
+            <li>Tidak memaksakan agama kepada orang lain</li>
+          </ol>
+        </div>
+
+        <div class="hl purple">
+          <strong>Contoh Sikap TIDAK Toleran (harus dihindari)</strong>
+          <ol class="nlist">
+            <li>Memusuhi tetangga yang berbeda agama</li>
+            <li>Mengganggu teman yang sedang berpuasa</li>
+            <li>Hanya berteman dengan teman yang suku dan agamanya sama</li>
+            <li>Memaksa orang lain mengikuti agama atau keyakinan kita</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 2. KEBERAGAMAN -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('b-keb', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>2. Keberagaman Indonesia</span>
+          <span class="badge b-amber">Topik 2</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="b-keb">
+
+        <div class="hl">
+          <strong>Bhinneka Tunggal Ika</strong><br>
+          Semboyan bangsa Indonesia yang berarti <strong>"Berbeda-beda tetapi tetap satu jua"</strong>.
+          Berasal dari kitab <strong>Sutasoma</strong> karya Mpu Tantular (era Kerajaan Majapahit).
+        </div>
+
+        <div class="hl amber">
+          <strong>6 Agama yang Diakui di Indonesia</strong>
+          <ol class="nlist">
+            <li>Islam</li>
+            <li>Kristen Protestan</li>
+            <li>Katolik</li>
+            <li>Hindu</li>
+            <li>Buddha</li>
+            <li>Konghucu</li>
+          </ol>
+          Kebebasan beragama dijamin dalam <strong>UUD 1945 Pasal 29 Ayat 2</strong>.
+        </div>
+
+        <div class="hl green">
+          <strong>Bentuk-Bentuk Keberagaman di Indonesia</strong>
+          <table class="mat">
+            <tr><th>Jenis</th><th>Contoh</th></tr>
+            <tr><td>Suku Bangsa</td><td>Jawa, Sunda, Batak, Bugis, Dayak, Asmat, dll (300+ suku)</td></tr>
+            <tr><td>Agama</td><td>Islam, Kristen, Katolik, Hindu, Buddha, Konghucu</td></tr>
+            <tr><td>Bahasa Daerah</td><td>700+ bahasa daerah di seluruh Indonesia</td></tr>
+            <tr><td>Rumah Adat</td><td>Rumah Gadang (Sumbar), Joglo (Jawa), Tongkonan (Sulsel)</td></tr>
+            <tr><td>Pakaian Adat</td><td>Kebaya, Ulos, Baju Bodo, Koteka, dll</td></tr>
+            <tr><td>Adat Istiadat</td><td>Upacara adat, ritual penyambutan tamu, dll</td></tr>
+          </table>
+        </div>
+
+        <div class="hl blue">
+          <strong>Manfaat Keberagaman jika Dijaga dengan Baik</strong>
+          <ol class="nlist">
+            <li>Memperkaya identitas dan kekayaan bangsa</li>
+            <li>Menjadi daya tarik wisata (budaya, tradisi, kuliner)</li>
+            <li>Memperkuat persatuan melalui semboyan Bhinneka Tunggal Ika</li>
+            <li>Menjadi kekuatan dan kebanggaan nasional</li>
+          </ol>
+        </div>
+
+        <div class="hl">
+          <strong>Sikap yang Harus Dikembangkan (untuk persatuan dalam keberagaman)</strong>
+          <ol class="nlist">
+            <li>Menjaga toleransi dan kerukunan umat beragama ✓</li>
+            <li>Menerima keragaman suku dan budaya sebagai kekayaan bangsa ✓</li>
+          </ol>
+          <strong>Sikap yang Harus Dihindari:</strong>
+          <ol class="nlist">
+            <li>Menghapus/menolak semua keberagaman ✗</li>
+            <li>Menganggap suku dan budaya sendiri yang paling baik (etnosentrisme) ✗</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 3. PANCASILA & BERAGAMA -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('b-pan', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>3. Pancasila dan Keberagaman Agama</span>
+          <span class="badge b-purple">Topik 3</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="b-pan">
+
+        <div class="hl purple">
+          <strong>Sila ke-1: Ketuhanan Yang Maha Esa</strong><br>
+          Mencerminkan konsep beragama di Indonesia. Menjamin kebebasan setiap warga negara
+          untuk memeluk agama dan beribadah sesuai keyakinannya masing-masing tanpa paksaan.
+        </div>
+
+        <div class="hl">
+          <strong>5 Sila Pancasila dan Penerapannya dalam Keberagaman</strong>
+          <table class="mat">
+            <tr><th>Sila</th><th>Penerapan dalam Keberagaman</th></tr>
+            <tr><td>Sila ke-1</td><td>Menghormati pemeluk agama lain, tidak memaksakan agama</td></tr>
+            <tr><td>Sila ke-2</td><td>Memperlakukan semua orang dengan adil tanpa diskriminasi</td></tr>
+            <tr><td>Sila ke-3</td><td>Menjaga persatuan di tengah perbedaan, gotong royong</td></tr>
+            <tr><td>Sila ke-4</td><td>Musyawarah menghargai pendapat semua pihak</td></tr>
+            <tr><td>Sila ke-5</td><td>Keadilan sosial untuk semua warga tanpa memandang suku/agama</td></tr>
+          </table>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 4. WILAYAH & PROVINSI -->
+    <div class="card">
+      <div class="card-title" onclick="toggleCard('b-prov', this.querySelector('.arrow'))">
+        <div class="left">
+          <span>4. Wilayah dan Provinsi Indonesia</span>
+          <span class="badge b-teal">Topik 4</span>
+        </div>
+        <span class="arrow open">▶</span>
+      </div>
+      <div class="card-body open" id="b-prov">
+
+        <div class="hl teal">
+          <strong>Fakta Penting Wilayah Indonesia</strong>
+          <ol class="nlist">
+            <li>Indonesia terdiri dari <strong>38 provinsi</strong> (setelah pemekaran 4 provinsi baru di Papua tahun 2022)</li>
+            <li>Wilayah yang terdiri atas beberapa kabupaten disebut <strong>Provinsi</strong></li>
+            <li>Indonesia adalah negara kepulauan terbesar di dunia</li>
+          </ol>
+        </div>
+
+        <div class="hl">
+          <strong>Struktur Pemerintahan Daerah</strong>
+          <table class="mat">
+            <tr><th>Wilayah</th><th>Pemimpin</th><th>Kepolisian</th><th>Masa Jabatan</th></tr>
+            <tr><td>Provinsi</td><td>Gubernur & Wakil Gubernur</td><td>Polda</td><td>5 tahun</td></tr>
+            <tr><td>Kabupaten</td><td>Bupati & Wakil Bupati</td><td>Polres</td><td>5 tahun</td></tr>
+            <tr><td>Kota/Kotamadya</td><td>Wali Kota & Wakil Wali Kota</td><td>Polres</td><td>5 tahun</td></tr>
+            <tr><td>Kecamatan</td><td>Camat</td><td>Polsek</td><td>—</td></tr>
+            <tr><td>Kelurahan/Desa</td><td>Lurah / Kepala Desa</td><td>—</td><td>—</td></tr>
+          </table>
+        </div>
+
+        <div class="hl amber">
+          <strong>Daerah Istimewa / Otonomi Khusus di Indonesia</strong>
+          <ol class="nlist">
+            <li><strong>DKI Jakarta</strong> — Daerah Khusus Ibu Kota</li>
+            <li><strong>DIY</strong> — Daerah Istimewa Yogyakarta (Gubernur = Sultan yang bertahta, tidak dipilih pemilu)</li>
+            <li><strong>Aceh</strong> — Daerah Istimewa/Otonomi Khusus (menerapkan syariat Islam)</li>
+            <li><strong>Papua</strong> — Otonomi Khusus (termasuk Papua Barat)</li>
+          </ol>
+        </div>
+
+        <div class="hl green">
+          <strong>Provinsi-Provinsi Penting yang Sering Diujikan</strong>
+          <table class="mat">
+            <tr><th>Provinsi</th><th>Ibu Kota</th><th>Pulau</th></tr>
+            <tr><td>Aceh</td><td>Banda Aceh</td><td>Sumatra</td></tr>
+            <tr><td>Sumatra Utara</td><td>Medan</td><td>Sumatra</td></tr>
+            <tr><td>Sumatra Barat</td><td>Padang</td><td>Sumatra</td></tr>
+            <tr><td>Riau</td><td>Pekanbaru</td><td>Sumatra</td></tr>
+            <tr><td>Lampung</td><td>Bandar Lampung</td><td>Sumatra</td></tr>
+            <tr><td>DKI Jakarta</td><td>Jakarta</td><td>Jawa</td></tr>
+            <tr><td>Jawa Barat</td><td>Bandung</td><td>Jawa</td></tr>
+            <tr><td>Jawa Tengah</td><td>Semarang</td><td>Jawa</td></tr>
+            <tr><td>DIY</td><td>Yogyakarta</td><td>Jawa</td></tr>
+            <tr><td>Jawa Timur</td><td>Surabaya</td><td>Jawa</td></tr>
+            <tr><td>Bali</td><td>Denpasar</td><td>Bali</td></tr>
+            <tr><td>Kalimantan Barat</td><td>Pontianak</td><td>Kalimantan</td></tr>
+            <tr><td>Kalimantan Tengah</td><td>Palangkaraya</td><td>Kalimantan</td></tr>
+            <tr><td>Kalimantan Timur</td><td>Samarinda</td><td>Kalimantan</td></tr>
+            <tr><td>Kalimantan Selatan</td><td>Banjarmasin</td><td>Kalimantan</td></tr>
+          </table>
+        </div>
+
+        <div class="hl">
+          <strong>Timor Leste — Bekas Provinsi Indonesia</strong><br>
+          Dulu bernama <strong>Timor Timur</strong>, provinsi ke-27 Indonesia. Resmi merdeka menjadi negara
+          <strong>Timor Leste</strong> pada tahun <strong>2002</strong>.
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /tab-materi -->
+
+  <!-- ══════════════════════════════════════
+       SECTION: SOAL PG
+  ══════════════════════════════════════ -->
+  <div id="tab-soal" class="section">
+    <div class="score-bar">
+      <div>
+        <div class="score-num" id="skor-pg">0 / 0</div>
+        <div class="score-lbl">Jawaban benar dari soal yang dikerjakan (total 20 soal)</div>
+      </div>
+      <button class="reset-btn" onclick="resetPG()">Ulangi Semua</button>
+    </div>
+    <div id="pg-list"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION: SOAL ISIAN
+  ══════════════════════════════════════ -->
+  <div id="tab-isian" class="section">
+    <div id="isian-list"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION: SOAL URAIAN / ESSAY
+  ══════════════════════════════════════ -->
+  <div id="tab-essay" class="section">
+    <div class="card" style="border-left: 3px solid #ba7517; border-radius: 0 12px 12px 12px;">
+      <p style="font-size:13px; color: var(--text2); line-height:1.6;">
+        Tulis jawabanmu di kotak masing-masing soal, lalu klik
+        <strong>"Lihat Kunci Jawaban"</strong> untuk mencocokan dengan jawaban yang benar.
+      </p>
+    </div>
+    <div id="essay-list"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION: FLASHCARD
+  ══════════════════════════════════════ -->
+  <div id="tab-flash" class="section">
+    <div class="fl-filter"   id="fl-filter"></div>
+    <div class="fl-progress" id="fl-progress"></div>
+    <div class="fl-card"     id="fl-card" onclick="flipCard()">
+      <div class="fl-cat-pill badge" id="fl-cat-pill"></div>
+      <div class="fl-front"  id="fl-front"></div>
+      <div class="fl-back"   id="fl-back"></div>
+      <div class="fl-flip-hint" id="fl-flip-hint">Klik untuk lihat jawaban</div>
+    </div>
+    <div class="fl-nav">
+      <button onclick="prevCard()">← Sebelumnya</button>
+      <button onclick="flipCard()">Balik Kartu</button>
+      <button onclick="nextCard()">Selanjutnya →</button>
+    </div>
+  </div>
+
+</div><!-- /app -->
+<script src="script.js"></script>
+</body>
+</html>
